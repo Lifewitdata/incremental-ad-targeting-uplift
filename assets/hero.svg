@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.55" stop-color="#1d4ed8"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+  <circle cx="1020" cy="90" r="150" fill="#ffffff" opacity="0.08"/>
+  <circle cx="1120" cy="300" r="110" fill="#ffffff" opacity="0.08"/>
+  <polyline points="760,280 850,235 930,190 1010,120 1100,70" fill="none" stroke="#fbbf24" stroke-width="7" stroke-linecap="round"/>
+  <polyline points="760,280 850,260 930,235 1010,205 1100,175" fill="none" stroke="#e2e8f0" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round"/>
+  <text x="60" y="105" font-family="Arial, sans-serif" font-size="52" font-weight="bold" fill="#ffffff">Incremental Ad Targeting</text>
+  <text x="60" y="160" font-family="Arial, sans-serif" font-size="34" fill="#dbeafe">Uplift vs Likelihood Targeting (ML-Driven)</text>
+  <text x="60" y="220" font-family="Arial, sans-serif" font-size="24" fill="#e0f2fe">Spend the budget where ads change behaviour — not where users come anyway.</text>
+  <rect x="60" y="250" width="330" height="42" rx="21" fill="#ffffff" opacity="0.18"/>
+  <text x="82" y="278" font-family="Arial, sans-serif" font-size="20" fill="#ffffff">Mock brief · Criteo data · Not RZR data</text>
+</svg>

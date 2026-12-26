@@ -1,0 +1,80 @@
+{
+  "title": "Incremental Ad Targeting \u2014 Uplift vs Likelihood Targeting (ML-Driven)",
+  "mock_disclaimer": "Mock portfolio project. Not written or endorsed by RZR Global. Criteo data, not RZR data.",
+  "data_source": "10% random sample (seed 42) of Criteo v2.1 via Criteo Hugging Face mirror",
+  "full_file_rows": 13979592,
+  "sample_rows": 1397106,
+  "treatment_share": 0.8504515763299277,
+  "visit_rate_control": 0.03771986502979396,
+  "visit_rate_treated": 0.048465246164062246,
+  "visit_lift_pp": 1.0745381134268288,
+  "visit_lift_ci_pp": [
+    0.9841803386243149,
+    1.164895888229343
+  ],
+  "visit_relative_lift": 0.28487326573890936,
+  "conversion_rate_control": 0.0019048986526910283,
+  "conversion_rate_treated": 0.0030584823228306363,
+  "conversion_lift_pp": 0.1153583670139608,
+  "conversion_lift_ci_pp": [
+    0.0941888934912087,
+    0.13652784053671288
+  ],
+  "conversion_relative_lift": 0.6055879500518065,
+  "test_rows": 419132,
+  "auuc_uplift": 0.09006892946665734,
+  "auuc_likelihood": 0.0883451646743825,
+  "auuc_random": 0.010195371152477534,
+  "auuc_diff_uplift_minus_likelihood": 0.0017237647922748456,
+  "auuc_diff_bootstrap_ci": [
+    -0.017623526843383162,
+    0.017837430394055106
+  ],
+  "live_test_users_per_arm_top30": 1629,
+  "seed": 42,
+  "uplift_at_10_uplift_pp": 6.334906830753262,
+  "uplift_at_10_uplift_pp_ci": [
+    5.153137119278842,
+    7.488251882337203
+  ],
+  "uplift_at_30_uplift_pp": 3.044778057812303,
+  "uplift_at_30_uplift_pp_ci": [
+    2.588317524952588,
+    3.488849439402924
+  ],
+  "uplift_at_50_uplift_pp": 1.993893301488949,
+  "uplift_at_50_uplift_pp_ci": [
+    1.7082079089960216,
+    2.274506908259101
+  ],
+  "uplift_at_10_likelihood_pp": 5.329297072413758,
+  "uplift_at_10_likelihood_pp_ci": [
+    4.023592997038036,
+    6.625771720234079
+  ],
+  "uplift_at_30_likelihood_pp": 3.062677816831588,
+  "uplift_at_30_likelihood_pp_ci": [
+    2.533823689026972,
+    3.559095275090687
+  ],
+  "uplift_at_50_likelihood_pp": 2.0077055256168927,
+  "uplift_at_50_likelihood_pp_ci": [
+    1.6904915838220371,
+    2.3268414451855595
+  ],
+  "uplift_at_10_random_pp": 1.4924295322841508,
+  "uplift_at_10_random_pp_ci": [
+    0.9992690137006467,
+    1.961593926119556
+  ],
+  "uplift_at_30_random_pp": 1.1914336038656603,
+  "uplift_at_30_random_pp_ci": [
+    0.8930746024247813,
+    1.4950684085370602
+  ],
+  "uplift_at_50_random_pp": 1.1459039521390115,
+  "uplift_at_50_random_pp_ci": [
+    0.9120362412868465,
+    1.3758408442731007
+  ]
+}
